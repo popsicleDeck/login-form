@@ -1,0 +1,96 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  height: 100dvh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-image: url("jellyfish.jpg");
+  background-postion: center;
+  background-attachment: fixed;
+  background-size: cover;
+  background-repeat: no-repeat;
+  color: rgba(255, 255, 255, 0.9);
+  font-family: "Montserrat", sans-serif;
+}
+
+.container {
+  border-top: 1px outset rgba(255, 255, 255, 0.8);
+  border-right: 1px solid rgba(255, 255, 255, 0.7);
+  box-shadow: -2px 5px 15px rgb(0, 46, 144, 0.7);
+  width: 400px;
+  height: 500px;
+  background-color: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(8px);
+  border-radius: 20px;
+  padding: 30px;
+}
+h1 {
+  font-family: "Italiana", sans-serif;
+  width: fit-content;
+  margin: auto;
+  color: rgba(255, 255, 255, 0.9);
+  text-shadow: 2px 2px 4px skyblue;
+  margin-bottom: 10px;
+}
+
+input[type="password"],
+input[type="text"] {
+  color: rgba(255, 255, 255, 0.8);
+  display: block;
+  border: 0.8px outset rgb(50, 73, 117);
+  background-color: transparent;
+  border-radius: 7px;
+  margin: 10px 0;
+  padding: 8px;
+  border-top: 0.6px outset rgba(255, 255, 255, 0.9);
+  border-right: 0.6px outset rgba(255, 255, 255, 0.8);
+  box-shadow: 1px 1px 5px skyblue;
+  caret-color: rgba(255, 255, 255, 0.7);
+}
+input:focus {
+  outline: 1px inset rgb(1, 91, 207);
+}
+
+::placeholder {
+  color: white;
+}
+label {
+  color: white;
+  font-size: 0.9rem;
+  font-family: "Montserrat", sans-serif;
+  display: block;
+}
+
+label[for="remember"] {
+  display: inline;
+  font-size: 0.8rem;
+}
+input[type="checkbox"] {
+  background-color: skyblue;
+  accent-color: skyblue;
+  bordre-radius: 20px;
+}
+.extra {
+  display: flex;
+  justify-content: space-between;
+}
+a {
+  color: rgba(172, 210, 250, 0.7);
+  text-decoration: underline;
+  font-size: 0.8rem;
+  font-weight: bold;
+}
+btn {
+  text-shadow: 2px 2px 2px rgb(0, 69, 190);
+  border-top: 0.6px outset rgba(255, 255, 255, 0.9);
+
+  border-right: 0.6px outset rgba(255, 255, 255, 0.8);
+  box-shadow: 1px 1px 5px skyblue;
+  border-radius: 8px;
+  background-color: rgba(145, 209, 249, 0.1);
+  padding: 5px;
+}
